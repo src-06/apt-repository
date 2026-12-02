@@ -1,0 +1,45 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: trixie
+Date: Wed, 02 Dec 2026 15:28:55 UTC
+Architectures: amd64 i386
+Components: main
+Description: Third party repository for Debian Trixie/Stable
+MD5Sum:
+ b62c2b0c9f3f94ac35b2913d2e0cdc42 1135 main/binary-amd64/Packages
+ 54ec4770a74541ba7a32ce567c626032 639 main/binary-amd64/Packages.gz
+ 70f5752357c1880e2703d4fa49e5d390 97 main/binary-amd64/Release
+ b62c2b0c9f3f94ac35b2913d2e0cdc42 1135 main/binary-i386/Packages
+ 54ec4770a74541ba7a32ce567c626032 639 main/binary-i386/Packages.gz
+ 69167e79fdcc2ddc7d6b6b00eb813319 96 main/binary-i386/Release
+SHA1:
+ f1c7efc87a44bdca9200bdc5f634285d7f83a8f9 1135 main/binary-amd64/Packages
+ 2163da3ade366c377060669071c5353a27fb8b3d 639 main/binary-amd64/Packages.gz
+ 8b06ebd9e9fbeaad2f9073cc9cd80ee588dd9f6c 97 main/binary-amd64/Release
+ f1c7efc87a44bdca9200bdc5f634285d7f83a8f9 1135 main/binary-i386/Packages
+ 2163da3ade366c377060669071c5353a27fb8b3d 639 main/binary-i386/Packages.gz
+ 4c49d4cacbeee7363c4ff736b0c259e1a4cba58b 96 main/binary-i386/Release
+SHA256:
+ 7ac394909152eed80a819db88661800feac592d2d718bc6872e175ed94af98be 1135 main/binary-amd64/Packages
+ eb7e8cb18d6d4d1ef989eeb286007c3f8950df2d67e08870d6d513056b5d58a9 639 main/binary-amd64/Packages.gz
+ 15d17b938348107f5241e4c04465109a900c95b46af730d4cfbffba584e167cd 97 main/binary-amd64/Release
+ 7ac394909152eed80a819db88661800feac592d2d718bc6872e175ed94af98be 1135 main/binary-i386/Packages
+ eb7e8cb18d6d4d1ef989eeb286007c3f8950df2d67e08870d6d513056b5d58a9 639 main/binary-i386/Packages.gz
+ 2aa726fe184caf6f95bb178206d1cc286c01bf4a43f0541a8f3bf50e80d16ea0 96 main/binary-i386/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEoYgNm5zBMe3YgWr57hBj5QQB0dUFAmsQOTcACgkQ7hBj5QQB
+0dWlthAAviFOU4gelDtd3E+NNoa2UVXfa9U1H56wSTg9lMrN5FMUwu3PAmfwsCtM
+sMAV/MlPY9DKeDqT2LLdHPoZnXBmTBWYQmA3QLnPg2mGFGXUeMxgVUl80cXtx8OQ
++lOlT5qJr/6t3SvebIrMmmYhUQ6zkZhR5cPCKbYpO/jYlU3lN2UqV2o/YrHJQO0l
+gBkBgZGMSYTfpy6vbD6Z9sN7eeg/meCKXeNU2jpX2JwowiBrMz9pxXexmuq11PUH
+oUOBl80tDC0QzVINtVA/pAPi7DOyfLNqsjAtkN7XhR//MfSCVUzZUDtpyFSes4Q9
+SefDQhcSRq9C0TUEhIlUeTz3+JfPoWsqduaES9fkDL47iQVHAQk48InopdV6GLHv
+yqsZG4lDUdOE9EGEu2WrthSckca9xnk+N7nW95pZShViDxTgNTJkMrZ2T2lwy4NR
++gKAb8KaCetxPC98xeAnWILsgth+uuuxpjOGx4D4njUP64KXHYN+CuJ0vWiO/9BG
+DqJhnr9c9clEgjYWdYRBYlI+0MIFLxbT+IlwpFTG9Rz9PvO1M3iRwXCCgsCVNOh/
+bxE/TFWwIlbNmNOnfCKJ7ZqKV64PIIxMXbcW0aOTmUa4VlZ4jkYgzzSy/6mg1Ut9
+nR/+wqaFu7n8RK8t4a9Y0H0urN5ErCgsXC599MHKDxIZye6yzac=
+=Ed7D
+-----END PGP SIGNATURE-----

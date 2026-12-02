@@ -1,0 +1,32 @@
+Package: src06-archive-keyring
+Version: 0.0.1
+Architecture: all
+Maintainer: Farell Reyhan Pradana <gotthardleoreceive@gmail.com>
+Priority: optional
+Section: misc
+Filename: pool/main/s/src06-archive-keyring/src06-archive-keyring_0.0.1_all.deb
+Size: 2052
+SHA256: 58fb0ff4b95924d12cd618d750a4d38778449ee372a20ba386469b52292d9c16
+SHA1: dc5afe7860793ee09d7f61786a9a615ce11038fe
+MD5sum: 6fee1064c50921783c672f085a6bac90
+Description: GPG archive keyring for src-06 apt repository
+ Public OpenPGP keys used to authenticate src-06
+ APT repository metadata.
+
+Package: wallpress
+Version: 0.0.1
+Architecture: all
+Installed-Size: 44
+Depends: ffmpeg
+Maintainer: Farell Reyhan Pradana <gotthardleoreceive@gmail.com>
+Priority: optional
+Section: video
+Filename: pool/main/w/wallpress/wallpress_0.0.1_all.deb
+Size: 4744
+SHA256: 41923e2061df7e9bb8780e29bb9e90e048b4e02ef926f5fa1905674eadfc8cb3
+SHA1: 42fc25f56adb41b8d9e917523479f8288d67dd03
+MD5sum: 74a487da7f0b99ae6ecbec46b02cb722
+Description: Batch video wallpaper compressor
+ CLI tool using FFmpeg to downscale, cap frame rates, strip audio,
+ and compress video wallpapers with size summary reports.
+

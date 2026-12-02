@@ -1,0 +1,45 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: sid
+Date: Wed, 02 Dec 2026 15:28:55 UTC
+Architectures: amd64 i386
+Components: main
+Description: Third party repository for Debian Sid/Unstable
+MD5Sum:
+ b62c2b0c9f3f94ac35b2913d2e0cdc42 1135 main/binary-amd64/Packages
+ 54ec4770a74541ba7a32ce567c626032 639 main/binary-amd64/Packages.gz
+ e2002cef766d2e56c7a901430c994d4a 96 main/binary-amd64/Release
+ b62c2b0c9f3f94ac35b2913d2e0cdc42 1135 main/binary-i386/Packages
+ 54ec4770a74541ba7a32ce567c626032 639 main/binary-i386/Packages.gz
+ e9fa66b4378f8309acbbcb4eda9a4dd0 95 main/binary-i386/Release
+SHA1:
+ f1c7efc87a44bdca9200bdc5f634285d7f83a8f9 1135 main/binary-amd64/Packages
+ 2163da3ade366c377060669071c5353a27fb8b3d 639 main/binary-amd64/Packages.gz
+ 76bdb6e490e35be938dbe7fe0c0fb41b8b291121 96 main/binary-amd64/Release
+ f1c7efc87a44bdca9200bdc5f634285d7f83a8f9 1135 main/binary-i386/Packages
+ 2163da3ade366c377060669071c5353a27fb8b3d 639 main/binary-i386/Packages.gz
+ 2470fd4418ff7170f3c8be67bb2ebf65e00da41d 95 main/binary-i386/Release
+SHA256:
+ 7ac394909152eed80a819db88661800feac592d2d718bc6872e175ed94af98be 1135 main/binary-amd64/Packages
+ eb7e8cb18d6d4d1ef989eeb286007c3f8950df2d67e08870d6d513056b5d58a9 639 main/binary-amd64/Packages.gz
+ 1076058f3afc82b49131856b7781970bede5be2ffb22c6d472359ea49853694d 96 main/binary-amd64/Release
+ 7ac394909152eed80a819db88661800feac592d2d718bc6872e175ed94af98be 1135 main/binary-i386/Packages
+ eb7e8cb18d6d4d1ef989eeb286007c3f8950df2d67e08870d6d513056b5d58a9 639 main/binary-i386/Packages.gz
+ ed37cfcaebb9e2c69bdbb7b774e5f1338339f58b8dcf7651fd3246113202679d 95 main/binary-i386/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEoYgNm5zBMe3YgWr57hBj5QQB0dUFAmsQOTcACgkQ7hBj5QQB
+0dUnnw/+O70/QdRreReIPYHO4wBemgvycg76yPENJXF4O/C3luC1B7Ud9ZFp1rFD
++jpMHyO6VOp49F2nBH/VkZ3neh0rnXtBj1nDZbbev/LCRWGKkrWqh1RqXFFAj0tS
+RnWkmLgLUxNL/QvCRCsvyDI5zDS9cpdbpqkeUGgdDYQRe951ZupFqeH8Y7+oAL3Q
+j6MCoNDo71mjiH9bj5kfDHeG42F2rvhq83LfCyxKWqN0iIy03UmBSxvo8OJmqo7y
+BNwbCIfeZZTpmdV+QjlEeMvYLjSm7O9TaLAFTO95/6QKb0MvFdDZEULMLX+Vxowv
+w2F5P8TYVMvQoax7IKeBSAOsSp4uh0NeKQbIEZ5j5K3er3BJ2dNcFKMf23uEA/UD
+OwI1O7hz7Ylr84Bxe8cDa/KaaGCduZFrkBBRPoHBAXYvEp7WqNlUaKuPT4m9y/qS
+nRHa5Dqhgnkzn7LWW0QR5qly5bOB7ClWc7EnXPgdtfOoSdjBox60gsbw6G4mbRA7
+toLbWU5J+7az2wCTVJwRj1s+a6hJXS/5VulungwFavt6uYHh3Xy6FwqLPfGWkzf2
+nNe6+QvVd18vlr4kamRQM2fwyObXUhD5lO+eMolKCPVA3kf9V//bLHhupg2TV9Re
+ChaTaWSU4/9XDIUjpqetYz/s/V/XgdATGCRzaLfidPIyVDZY9n4=
+=2ytE
+-----END PGP SIGNATURE-----

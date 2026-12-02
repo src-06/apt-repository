@@ -1,0 +1,26 @@
+Codename: trixie
+Date: Wed, 02 Dec 2026 15:28:55 UTC
+Architectures: amd64 i386
+Components: main
+Description: Third party repository for Debian Trixie/Stable
+MD5Sum:
+ b62c2b0c9f3f94ac35b2913d2e0cdc42 1135 main/binary-amd64/Packages
+ 54ec4770a74541ba7a32ce567c626032 639 main/binary-amd64/Packages.gz
+ 70f5752357c1880e2703d4fa49e5d390 97 main/binary-amd64/Release
+ b62c2b0c9f3f94ac35b2913d2e0cdc42 1135 main/binary-i386/Packages
+ 54ec4770a74541ba7a32ce567c626032 639 main/binary-i386/Packages.gz
+ 69167e79fdcc2ddc7d6b6b00eb813319 96 main/binary-i386/Release
+SHA1:
+ f1c7efc87a44bdca9200bdc5f634285d7f83a8f9 1135 main/binary-amd64/Packages
+ 2163da3ade366c377060669071c5353a27fb8b3d 639 main/binary-amd64/Packages.gz
+ 8b06ebd9e9fbeaad2f9073cc9cd80ee588dd9f6c 97 main/binary-amd64/Release
+ f1c7efc87a44bdca9200bdc5f634285d7f83a8f9 1135 main/binary-i386/Packages
+ 2163da3ade366c377060669071c5353a27fb8b3d 639 main/binary-i386/Packages.gz
+ 4c49d4cacbeee7363c4ff736b0c259e1a4cba58b 96 main/binary-i386/Release
+SHA256:
+ 7ac394909152eed80a819db88661800feac592d2d718bc6872e175ed94af98be 1135 main/binary-amd64/Packages
+ eb7e8cb18d6d4d1ef989eeb286007c3f8950df2d67e08870d6d513056b5d58a9 639 main/binary-amd64/Packages.gz
+ 15d17b938348107f5241e4c04465109a900c95b46af730d4cfbffba584e167cd 97 main/binary-amd64/Release
+ 7ac394909152eed80a819db88661800feac592d2d718bc6872e175ed94af98be 1135 main/binary-i386/Packages
+ eb7e8cb18d6d4d1ef989eeb286007c3f8950df2d67e08870d6d513056b5d58a9 639 main/binary-i386/Packages.gz
+ 2aa726fe184caf6f95bb178206d1cc286c01bf4a43f0541a8f3bf50e80d16ea0 96 main/binary-i386/Release
